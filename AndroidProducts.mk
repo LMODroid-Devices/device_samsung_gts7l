@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_gts7l.mk
+    $(LOCAL_DIR)/lmodroid_gts7l.mk

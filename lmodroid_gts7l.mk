@@ -12,9 +12,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/samsung/gts7l/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_tablet.mk)
+$(call inherit-product, vendor/lmodroid/config/common_full_tablet.mk)
 
-PRODUCT_NAME := lineage_gts7l
+PRODUCT_NAME := lmodroid_gts7l
 PRODUCT_DEVICE := gts7l
 PRODUCT_MANUFACTURER := samsung
 PRODUCT_BRAND := samsung
